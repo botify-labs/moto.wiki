@@ -20,8 +20,8 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [x] RegisterActivityType
     - [x] DeprecateActivityType
   - *Workflow Management*
-    - [ ] RegisterWorkflowType
-    - [ ] DeprecateWorkflowType
+    - [x] RegisterWorkflowType
+    - [x] DeprecateWorkflowType
   - *Domain Management*
     - [x] RegisterDomain
     - [x] DeprecateDomain
@@ -33,8 +33,8 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [x] ListActivityTypes
     - [x] DescribeActivityType
   - *Workflow Visibility*
-    - [ ] ListWorkflowTypes
-    - [ ] DescribeWorkflowType
+    - [x] ListWorkflowTypes
+    - [x] DescribeWorkflowType
   - *Workflow Execution Visibility*
     - [ ] DescribeWorkflowExecution
     - [ ] ListOpenWorkflowExecutions
