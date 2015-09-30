@@ -1,4 +1,4 @@
-This branch implements mocks for SWF endpoints, mapping directly to `boto.swf.Layer1`.
+This branch implements mocks for SWF endpoints, mapping directly to `boto.swf.Layer1`, which is the low-level layer used by `boto.swf.Layer2` and libraries above.
 
 Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest/developerguide/swf-api-by-category.html)):
 - **Actions Related to Activities**
