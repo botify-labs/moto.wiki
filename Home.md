@@ -43,13 +43,13 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [ ] CountClosedWorkflowExecutions
     - [ ] GetWorkflowExecutionHistory
   - *Domain Visibility*
-    - [x] ListDomains
+    - [x] ListDomains (limitation: `reverseOrder` not implemented)
     - [x] DescribeDomain
   - *Task List Visibility*
     - [ ] CountPendingActivityTasks
     - [ ] CountPendingDecisionTasks
 
 Limitations:
-- permissions and request limits are not implemented (is it needed? if so I'd love
-	to see an example of that elsewhere)
-- ...
+- permissions and request limits are not implemented, namely `LimitExceededFault` and `OperationNotPermittedFault` ; I don't think it's needed for now
+- pagination and max number of results are generally not implemented (`nextPageToken` is omitted in responses ; `nextPageToken` and `maximumPageSize` have no effect in requests) ; any pointer to help implement that in an elegant way? maybe useless?
+- 
