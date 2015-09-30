@@ -25,9 +25,6 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - *Domain Management*
     - [x] RegisterDomain
     - [x] DeprecateDomain
-  - *Workflow Execution Management*
-    - [ ] RequestCancelWorkflowExecution
-    - [ ] TerminateWorkflowExecution
 - **Visibility Actions**
   - *Activity Visibility*
     - [x] ListActivityTypes
