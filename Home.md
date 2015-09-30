@@ -17,8 +17,8 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [ ] TerminateWorkflowExecution
 - **Actions Related to Administration**
   - *Activity Management*
-    - [ ] RegisterActivityType
-    - [ ] DeprecateActivityType
+    - [x] RegisterActivityType
+    - [x] DeprecateActivityType
   - *Workflow Management*
     - [ ] RegisterWorkflowType
     - [ ] DeprecateWorkflowType
@@ -30,8 +30,8 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [ ] TerminateWorkflowExecution
 - **Visibility Actions**
   - *Activity Visibility*
-    - [ ] ListActivityTypes
-    - [ ] DescribeActivityType
+    - [x] ListActivityTypes
+    - [x] DescribeActivityType
   - *Workflow Visibility*
     - [ ] ListWorkflowTypes
     - [ ] DescribeWorkflowType
