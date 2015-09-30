@@ -43,7 +43,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [ ] CountClosedWorkflowExecutions
     - [ ] GetWorkflowExecutionHistory
   - *Domain Visibility*
-    - [x] ListDomains (limitation: `reverseOrder` not implemented)
+    - [x] ListDomains
     - [x] DescribeDomain
   - *Task List Visibility*
     - [ ] CountPendingActivityTasks
