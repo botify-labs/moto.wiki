@@ -33,7 +33,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [x] ListWorkflowTypes
     - [x] DescribeWorkflowType
   - *Workflow Execution Visibility*
-    - [ ] DescribeWorkflowExecution
+    - [x] DescribeWorkflowExecution
     - [ ] ListOpenWorkflowExecutions
     - [ ] ListClosedWorkflowExecutions
     - [ ] CountOpenWorkflowExecutions
