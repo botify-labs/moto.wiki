@@ -12,7 +12,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [ ] RespondDecisionTaskCompleted
 - **Actions Related to Workflow Executions**
   - [ ] RequestCancelWorkflowExecution
-  - [ ] StartWorkflowExecution
+  - [x] StartWorkflowExecution
   - [ ] SignalWorkflowExecution
   - [ ] TerminateWorkflowExecution
 - **Actions Related to Administration**
