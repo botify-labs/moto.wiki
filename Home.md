@@ -38,7 +38,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [ ] ListClosedWorkflowExecutions
     - [ ] CountOpenWorkflowExecutions
     - [ ] CountClosedWorkflowExecutions
-    - [ ] GetWorkflowExecutionHistory
+    - [x] GetWorkflowExecutionHistory
   - *Domain Visibility*
     - [x] ListDomains
     - [x] DescribeDomain
