@@ -44,7 +44,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [x] DescribeDomain
   - *Task List Visibility*
     - [ ] CountPendingActivityTasks
-    - [ ] CountPendingDecisionTasks
+    - [x] CountPendingDecisionTasks
 
 Limitations:
 - permissions and request limits are not implemented, namely `LimitExceededFault` and `OperationNotPermittedFault` ; I don't think it's needed for now
