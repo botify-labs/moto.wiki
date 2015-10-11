@@ -49,3 +49,4 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
 Limitations:
 - permissions and request limits are not implemented, namely `LimitExceededFault` and `OperationNotPermittedFault` ; I don't think it's needed for now
 - pagination and max number of results are generally not implemented (`nextPageToken` is omitted in responses ; `nextPageToken` and `maximumPageSize` have no effect in requests) ; any pointer to help implement that in an elegant way? maybe useless?
+- TODO: implement timeouts
