@@ -9,7 +9,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [ ] RecordActivityTaskHeartbeat
 - **Actions Related to Deciders**
   - [x] PollForDecisionTask
-  - [ ] RespondDecisionTaskCompleted
+  - [ ] RespondDecisionTaskCompleted (partial; see below for which decisions are implemented)
 - **Actions Related to Workflow Executions**
   - [ ] RequestCancelWorkflowExecution
   - [x] StartWorkflowExecution
@@ -45,6 +45,21 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - *Task List Visibility*
     - [ ] CountPendingActivityTasks
     - [x] CountPendingDecisionTasks
+
+Implemented decision types for RespondDecisionTaskCompleted endpoint:
+- [ ] CancelTimer
+- [ ] CancelWorkflowExecution
+- [ ] ContinueAsNewWorkflowExecution
+- [x] CompleteWorkflowExecution
+- [x] FailWorkflowExecution
+- [ ] RecordMarker
+- [ ] RequestCancelActivityTask
+- [ ] RequestCancelExternalWorkflowExecution
+- [ ] ScheduleActivityTask
+- [ ] ScheduleLambdaFunction
+- [ ] SignalExternalWorkflowExecution
+- [ ] StartChildWorkflowExecution
+- [ ] StartTimer
 
 Limitations:
 - permissions and request limits are not implemented, namely `LimitExceededFault` and `OperationNotPermittedFault` ; I don't think it's needed for now
