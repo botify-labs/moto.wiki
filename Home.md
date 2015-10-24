@@ -9,7 +9,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [ ] RecordActivityTaskHeartbeat
 - **Actions Related to Deciders**
   - [x] PollForDecisionTask
-  - [ ] RespondDecisionTaskCompleted (partial; see below for which decisions are implemented)
+  - [ ] RespondDecisionTaskCompleted (partial; see list of implemented decisions below)
 - **Actions Related to Workflow Executions**
   - [ ] RequestCancelWorkflowExecution
   - [x] StartWorkflowExecution
