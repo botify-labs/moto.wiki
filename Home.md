@@ -55,7 +55,7 @@ Implemented decision types for RespondDecisionTaskCompleted endpoint:
 - [ ] RecordMarker
 - [ ] RequestCancelActivityTask
 - [ ] RequestCancelExternalWorkflowExecution
-- [ ] ScheduleActivityTask
+- [x] ScheduleActivityTask
 - [ ] ScheduleLambdaFunction
 - [ ] SignalExternalWorkflowExecution
 - [ ] StartChildWorkflowExecution
