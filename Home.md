@@ -3,7 +3,7 @@ This branch implements mocks for SWF endpoints, mapping directly to `boto.swf.La
 Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest/developerguide/swf-api-by-category.html)):
 - **Actions Related to Activities**
   - [x] PollForActivityTask
-  - [ ] RespondActivityTaskCompleted
+  - [x] RespondActivityTaskCompleted
   - [ ] RespondActivityTaskFailed
   - [ ] RespondActivityTaskCanceled
   - [ ] RecordActivityTaskHeartbeat
