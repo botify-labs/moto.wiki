@@ -4,7 +4,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
 - **Actions Related to Activities**
   - [x] PollForActivityTask
   - [x] RespondActivityTaskCompleted
-  - [ ] RespondActivityTaskFailed
+  - [x] RespondActivityTaskFailed
   - [ ] RespondActivityTaskCanceled
   - [ ] RecordActivityTaskHeartbeat
 - **Actions Related to Deciders**
