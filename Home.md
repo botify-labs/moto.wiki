@@ -14,7 +14,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [ ] RequestCancelWorkflowExecution
   - [x] StartWorkflowExecution
   - [ ] SignalWorkflowExecution
-  - [ ] TerminateWorkflowExecution
+  - [x] TerminateWorkflowExecution
 - **Actions Related to Administration**
   - *Activity Management*
     - [x] RegisterActivityType
