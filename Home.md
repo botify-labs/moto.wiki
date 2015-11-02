@@ -9,7 +9,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [ ] RecordActivityTaskHeartbeat
 - **Actions Related to Deciders**
   - [x] PollForDecisionTask
-  - [ ] RespondDecisionTaskCompleted (partial; see list of implemented decisions below)
+  - [x] RespondDecisionTaskCompleted (partial; see below)
 - **Actions Related to Workflow Executions**
   - [ ] RequestCancelWorkflowExecution
   - [x] StartWorkflowExecution
@@ -46,7 +46,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
     - [x] CountPendingActivityTasks
     - [x] CountPendingDecisionTasks
 
-Implemented decision types for RespondDecisionTaskCompleted endpoint:
+Implemented decision types for [RespondDecisionTaskCompleted endpoint](http://docs.aws.amazon.com/amazonswf/latest/apireference/API_RespondDecisionTaskCompleted.html):
 - [ ] CancelTimer
 - [ ] CancelWorkflowExecution
 - [ ] ContinueAsNewWorkflowExecution
