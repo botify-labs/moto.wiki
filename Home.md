@@ -6,7 +6,7 @@ Implemented endpoints ([by category](http://docs.aws.amazon.com/amazonswf/latest
   - [x] RespondActivityTaskCompleted
   - [x] RespondActivityTaskFailed
   - [ ] RespondActivityTaskCanceled
-  - [ ] RecordActivityTaskHeartbeat
+  - [x] RecordActivityTaskHeartbeat
 - **Actions Related to Deciders**
   - [x] PollForDecisionTask
   - [x] RespondDecisionTaskCompleted (partial; see below)
