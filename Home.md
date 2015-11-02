@@ -61,7 +61,14 @@ Implemented decision types for RespondDecisionTaskCompleted endpoint:
 - [ ] StartChildWorkflowExecution
 - [ ] StartTimer
 
+Implemented [timeout types](http://docs.aws.amazon.com/amazonswf/latest/developerguide/swf-timeout-types.html):
+- [ ] Workflow Execution: Execution Start to Close
+- [ ] Decision Task: Start to Close
+- [ ] Activity Task: Heartbeat
+- [ ] Activity Task: Schedule to Close
+- [ ] Activity Task: Schedule to Start
+- [ ] Activity Task: Start to Close
+
 Limitations:
 - permissions and request limits are not implemented, namely `LimitExceededFault` and `OperationNotPermittedFault` ; I don't think it's needed for now
 - pagination and max number of results are generally not implemented (`nextPageToken` is omitted in responses ; `nextPageToken` and `maximumPageSize` have no effect in requests) ; any pointer to help implement that in an elegant way? maybe useless?
-- TODO: implement timeouts
