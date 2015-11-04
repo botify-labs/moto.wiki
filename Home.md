@@ -62,7 +62,7 @@ Implemented decision types for [RespondDecisionTaskCompleted endpoint](http://do
 - [ ] StartTimer
 
 Implemented [timeout types](http://docs.aws.amazon.com/amazonswf/latest/developerguide/swf-timeout-types.html):
-- [ ] Workflow Execution: Execution Start to Close
+- [x] Workflow Execution: Execution Start to Close
 - [x] Decision Task: Start to Close
 - [x] Activity Task: Heartbeat
 - [ ] Activity Task: Schedule to Close
