@@ -72,3 +72,4 @@ Implemented [timeout types](http://docs.aws.amazon.com/amazonswf/latest/develope
 Limitations:
 - permissions and request limits are not implemented, namely `LimitExceededFault` and `OperationNotPermittedFault` ; I don't think it's needed for now
 - pagination and max number of results are generally not implemented (`nextPageToken` is omitted in responses ; `nextPageToken` and `maximumPageSize` have no effect in requests) ; any pointer to help implement that in an elegant way? maybe useless?
+- in case of timeouts, the timeout events are properly timestamped but the successive decisions may not be ; this is because we don't have a running daemon to handle things at regular interval, so history is computed on demand afterwards ; this will eventually be fixed
